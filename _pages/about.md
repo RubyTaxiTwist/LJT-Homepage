@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), affiliated with the HKUST NLP Group and advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. (2020–2024).
+I am a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), affiliated with the HKUST NLP Group, led by Professor Junxian He. Professor He is my PhD supervisor and previously advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU). I graduated from SJTU in June 2024 with a B.Eng. (2020–2024).
 
 My research focuses on natural language processing and machine learning. My research interests include LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability.
 
@@ -37,13 +37,16 @@ My research focuses on natural language processing and machine learning. My rese
 ## Publications
 
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025, arXiv). **First author.**  
-  Authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
+  Authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.  
+  GitHub code repository available.
 
 - **On the Perception Bottleneck of VLMs for Chart Understanding** (2025, arXiv). **First author.**  
-  Authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
+  Authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.  
+  GitHub code repository: Vision4Chart.
 
 - **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024). **First author.**  
-  Authors: Shiqi Chen, Yu Cheng, Junxian He.
+  Authors: Shiqi Chen, Yu Cheng, Junxian He.  
+  GitHub code repository: Universal_Truthfulness_Hyperplane.
 
 - **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (ICML 2024).  
   Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
