@@ -120,9 +120,7 @@ analytics:
   google:
     tracking_id:
 include:
-  - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
